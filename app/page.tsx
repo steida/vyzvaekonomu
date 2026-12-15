@@ -110,9 +110,8 @@ export default function HomePage() {
           <p>
             Vyzýváme proto klimatology, politiky, novináře i širokou veřejnost,
             aby vedle klimatické vědy neignorovali základní ekonomickou realitu.
-            Nechceme, aby se s vaničkou vylilo i dítě – aby snaha zpomalit
-            oteplování nepodkopala ekonomiku, která financuje inovace, levnější
-            čistou energii i adaptaci.
+            Snaha zpomalit oteplování nesmí podkopat ekonomiku, která financuje
+            inovace, levnější čistou energii i adaptaci.
           </p>
         </article>
 

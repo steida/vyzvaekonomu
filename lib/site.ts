@@ -1,7 +1,7 @@
 export const SITE_URL = "https://vyzvaekonomu.cz";
 export const SITE_NAME = "Výzva ekonomů";
 export const SITE_DESCRIPTION =
-  "Závěry klimatologů nezpochybňujeme, ale klimatická opatření musí dávat smysl i ekonomicky. Jinak se s vaničkou vylije i dítě.";
+  "Závěry klimatologů nezpochybňujeme. Snaha zpomalit oteplování ale nesmí podkopat ekonomiku, která financuje inovace i adaptaci.";
 
 export const PUBLISHED_DATE = {
   label: "15. prosince 2026",
