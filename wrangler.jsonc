@@ -1,0 +1,17 @@
+// Serves the static export in out/ as an assets-only Worker: Cloudflare
+// serves the files and runs no Worker code.
+// https://developers.cloudflare.com/workers/static-assets/
+{
+  "name": "vyzvaekonomu",
+  "compatibility_date": "2026-10-07",
+  "assets": {
+    "directory": "./out",
+    // Unknown paths get 404.html with status 404.
+    "not_found_handling": "404-page",
+  },
+  // Attach vyzvaekonomu.cz as a Custom Domain on Cloudflare Workers Static Assets
+  // (and redirect www.vyzvaekonomu.cz to the apex via a Cloudflare Redirect Rule).
+  "routes": [{ "pattern": "vyzvaekonomu.cz", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+}

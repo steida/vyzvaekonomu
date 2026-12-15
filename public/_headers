@@ -1,0 +1,26 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
+
+# Next.js static export RSC payload files (*.txt) should not be indexed.
+/*.txt
+  X-Robots-Tag: noindex
+
+/robots.txt
+  ! X-Robots-Tag
+  ! Content-Type
+  Content-Type: text/plain; charset=utf-8
+
+# Next.js puts a content hash in these paths.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/icon.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/opengraph-image.png
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
