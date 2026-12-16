@@ -43,8 +43,9 @@ export default function HomePage() {
             <a href="https://www.ote-cr.cz/cs/statistika/statistika-poze/poskytnuta-podpora">
               30,7 miliardy korun
             </a>
-            . Stejně sporné je německé vypnutí funkčních jaderných elektráren,
-            jejichž výpadek po roce 2011 z velké části{" "}
+            . Stejně sporné je německé vypnutí funkčních jaderných elektráren po
+            Fukušimě: pod vlajkou energetické transformace jejich výpadek z
+            velké části{" "}
             <a href="https://doi.org/10.1093/jeea/jvac007">
               nahradilo uhlí a dovoz elektřiny
             </a>
@@ -52,7 +53,7 @@ export default function HomePage() {
           </p>
 
           <p>
-            Evropské firmy přitom podle{" "}
+            Evropské firmy podle{" "}
             <a href="https://commission.europa.eu/topics/competitiveness/draghi-report_en">
               Draghiho zprávy
             </a>{" "}
@@ -73,23 +74,17 @@ export default function HomePage() {
             na{"\u00A0"}to upozorňuje{" "}
             <a href="https://x.com/BjornLomborg">Bjørn Lomborg</a>. Jeho projekt{" "}
             <a href="https://netzerocostbenefit.com/">NetZeroCostBenefit.com</a>{" "}
-            počítá oteplení klimatickým modelem MAGICC, se kterým pracují i
+            počítá oteplení modelem MAGICC, se kterým pracují i
             zprávy Mezivládního panelu pro změnu klimatu (IPCC), a škody bere
             jako průměr odhadů Richarda Tola a nobelisty Williama Nordhause.
             Vychází mu, že rychlý celosvětový přechod na nulové emise do roku
             2050 stojí zhruba desetkrát víc než škody, kterým do konce století
             zabrání – v přepočtu na dnešní peníze vrací asi 9 centů z každého
-            dolaru. Přiznáváme rovnou, že máme vlastní práce nad hlavu a
-            nestíháme každý Lomborgův výpočet ověřovat do posledního detailu.
-            Data i kód ale dává ke stažení, takže by bylo fajn, kdyby se na ně
-            podívali i klimatologové. Ve srovnání s modely zemské atmosféry jde
-            v principu o mnohem jednodušší počty (jen je třeba myslet
-            sebekriticky a kontrafaktuálně: ptát se i na to, co jiného by se za
-            stejné peníze dalo udělat).
+            dolaru. Data i kód dává ke stažení.
           </p>
 
           <p>
-            Prosperita přitom lidi před výkyvy počasí chrání ze všeho nejvíc. Od
+            Prosperita přitom lidi před výkyvy počasí chrání nejvíc. Od
             dvacátých let minulého století kleslo{" "}
             <a href="https://doi.org/10.1016/j.techfore.2020.119981">
               riziko úmrtí při extrémech počasí zhruba o 99 %
@@ -108,8 +103,19 @@ export default function HomePage() {
           </p>
 
           <p>
+            Ekonomové nepočítají modely atmosféry a nechceme po klimatolozích,
+            aby počítali modely ekonomické. Každý máme vlastní práce nad hlavu
+            ve svém oboru. Politici ale o opatřeních nerozhodují ve
+            vzduchoprázdnu: reagují na veřejnou debatu a výzvy, které
+            klimatologové spoluutvářejí. Dává smysl sledovat závěry druhého
+            oboru – my bereme vážně fyziku klimatu a oni by při volání po
+            řešeních neměli přehlížet ekonomii (včetně kontrafaktuální otázky,
+            co jiného by se za stejné peníze dalo udělat).
+          </p>
+
+          <p>
             Vyzýváme proto klimatology, politiky, novináře i širokou veřejnost,
-            aby vedle klimatické vědy neignorovali základní ekonomickou realitu.
+            aby vedle klimatické vědy neignorovali ekonomickou realitu.
             Snaha zpomalit oteplování nesmí podkopat ekonomiku, která financuje
             inovace, levnější čistou energii i adaptaci.
           </p>
